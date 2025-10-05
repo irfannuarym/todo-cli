@@ -1,0 +1,18 @@
+# Ignore Cargo build directory
+/target/
+
+# Ignore backup files created by some editors
+**/*.rs.bk
+
+# Ignore IDE/Editor specific files
+# VS Code
+.vscode/
+# IntelliJ / CLion / RustRover
+.idea/
+
+# By default, Cargo.lock is checked in for binary projects
+# If this is a library, you might ignore it by uncommenting below
+# Cargo.lock
+
+# Ignore dotenv files (jika kamu pakai)
+*.env
